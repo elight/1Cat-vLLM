@@ -1,0 +1,349 @@
+benchmarks/benchmark_flashnext_acceptance.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_gguf_dense_projection.py:9:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_gguf_model.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_gguf_quantization_inventory.py:276:41: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_packed_ple_results.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_sm70_decode.py:143:25: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_decode.py:149:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_dflash2_gsm8k.py:361:5: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_sm70_flashinfer_volta_mma_micro.py:387:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_fp8_qpn8.py:14:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/benchmark_sm70_hmma884_schedule_micro.py:300:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_hmma884_schedule_micro.py:312:31: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_model_tokens.py:88:25: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_model_tokens.py:94:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_model_tokens.py:109:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_full_phase_allp_micro.py:372:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_full_phase_micro.py:372:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_splitkv_micro.py:385:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_splitkv_micro.py:385:59: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_splitkv_micro.py:415:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm32_splitkv_micro.py:418:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_native_bm64_allp_micro.py:408:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/benchmark_sm70_serving_quality.py:633:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/compare_sm70_quality_trace.py:44:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/compare_sm70_quality_trace.py:351:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/diagnose_sm70_hcx_schedule.py:16:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/diagnose_sm70_qsa_schedule.py:11:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/flashnext_prefill/moe_tiles.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/flashnext_prefill/moe_tiles.py:37:5: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/flashnext_prefill/side_stream_contention.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_dp4a_down.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_dp4a_expert.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_lut4_experts.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_q8_intermediate.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_raw_grouped.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_scalar_lut.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_gguf_small_down.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_fp8_graph_capture.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_gdn_preprocess.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hc_batch_native_tp4.py:235:9: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hc_ll.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hc_loads.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hcx_schedule.py:11:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hcx_stages.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_hcxo_schedule.py:13:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/kernels/benchmark_sm70_router_native.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/profile_sm70_fp8_qpn8_gated_pair_ncu.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/profile_sm70_fp8_qpn8_ncu.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+benchmarks/run_sm70_quality_speed_matrix.py:747:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_quality_speed_matrix.py:752:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2018:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2020:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2033:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2035:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2042:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2093:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2094:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2104:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2105:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2155:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2160:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2165:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2170:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+benchmarks/run_sm70_release_matrix.py:2175:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/entrypoints/serve/disagg/test_serving_tokens.py:78:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/ir/ir_test_utils.py:42:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/kernels/quantization/test_gguf_dense_segments.py:122:5: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_gguf_dp4a.py:3:1: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_gguf_dp4a_banks.py:4:1: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_gguf_dp4a_scalar_lut.py:4:1: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_gguf_lut4_experts.py:3:1: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_gguf_raw_grouped.py:4:1: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_nvfp4_quant.py:101:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/kernels/quantization/test_sm70_gemm_workspace.py:168:5: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_sm70_nvfp4_native_layout.py:15:5: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_sm70_nvfp4_native_layout.py:63:5: I001 [*] Import block is un-sorted or un-formatted
+tests/kernels/quantization/test_sm70_nvfp4_native_layout.py:122:5: I001 [*] Import block is un-sorted or un-formatted
+tests/models/multimodal/generation/vlm_utils/builders.py:66:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/case_filtering.py:71:37: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/model_utils.py:1294:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/model_utils.py:1379:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/model_utils.py:1383:18: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/model_utils.py:1448:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/models/multimodal/generation/vlm_utils/model_utils.py:1451:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/quantization/test_compressed_tensors.py:341:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/tool_parsers/test_glm4_moe_tool_parser.py:1452:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/v1/attention/test_flash_v100_impl_composition.py:649:28: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/v1/kv_connector/unit/test_nixl_connector_hma.py:418:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/v1/test_tensor_ipc_queue.py:201:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/v1/test_tensor_ipc_queue.py:650:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tests/v1/worker/test_gpu_input_batch.py:55:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/config_inventory.py:54:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/config_inventory.py:166:41: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/generate_architecture_reference.py:53:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/generate_architecture_reference.py:141:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/generate_architecture_reference.py:227:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_boolean_context_manager.py:35:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_env_registration.py:159:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_env_registration.py:176:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_layering.py:104:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_layering.py:119:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/check_layering.py:145:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/environment_readers.py:82:18: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/environment_readers.py:89:18: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/environment_readers.py:169:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/environment_readers.py:231:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/generate_attention_backend_docs.py:918:25: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/pre_commit/validate_config.py:30:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/ruff_baseline.py:32:89: E501 Line too long (90 > 88)
+tools/sm70/flash_v100_audit.py:96:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/sm70/flash_v100_audit.py:152:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/sm70/flash_v100_trace.py:67:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/sm70/flash_v100_trace.py:168:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+tools/sm70/flash_v100_trace.py:172:29: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/benchmarks/lib/endpoint_request_func.py:312:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/benchmarks/lib/utils.py:99:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/compilation/codegen.py:226:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/compilation/cuda_graph.py:396:37: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/compilation/passes/inductor_pass.py:93:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/compilation/passes/ir/utils.py:23:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/compilation/piecewise_backend.py:202:42: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/config/speculative.py:1018:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/config/utils.py:182:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/config/utils.py:240:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/config/utils.py:276:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/config/utils.py:300:40: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/connections.py:42:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/connections.py:53:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/cute_utils/cvt.py:40:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/distributed/device_communicators/shm_object_storage.py:359:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/distributed/parallel_state.py:710:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/offline_utils.py:504:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/chat_completion/protocol.py:592:55: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/completion/protocol.py:292:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/engine/serving.py:303:32: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/responses/protocol.py:489:34: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/responses/serving.py:709:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/responses/serving.py:858:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/responses/serving.py:871:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/openai/responses/utils.py:182:57: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/pooling/base/serving.py:336:32: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/pooling/embed/io_processor.py:212:25: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/utils.py:130:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/entrypoints/utils.py:371:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/ir/util.py:27:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/lora/utils.py:223:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/lora/utils.py:226:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/fused_moe/prepare_finalize/deepep_ll.py:181:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/linear.py:1159:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/linear.py:1441:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py:1684:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/pooler/activations.py:84:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/compressed_tensors/transform/schemes/linear_qutlass_nvfp4.py:23:9: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/compressed_tensors/transform/schemes/linear_qutlass_nvfp4.py:41:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:246:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:316:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:331:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:394:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:410:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:425:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:451:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/inc.py:465:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/modelopt.py:209:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/modelopt.py:214:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/modelopt.py:231:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/modelopt.py:2674:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/modelopt.py:2680:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/quark/quark.py:126:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/quark/quark.py:137:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/utils/flashinfer_mxint4_moe.py:266:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/layers/quantization/utils/nvfp4_emulation_utils.py:513:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/bitsandbytes_loader.py:500:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/bitsandbytes_loader.py:505:18: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/bitsandbytes_loader.py:509:18: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/reload/layerwise.py:187:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/reload/layerwise.py:240:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/model_loader/utils.py:123:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/aya_vision.py:303:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/cohere_asr.py:2217:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/fireredlid.py:655:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/funaudiochat.py:873:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/funaudiochat.py:903:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/gemma4_mm.py:662:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/granite_speech.py:654:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/graph_contract.py:59:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/kanana_v.py:679:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/keye.py:886:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/keye_vl1_5.py:245:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/kimi_audio.py:268:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/kimi_audio.py:535:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/kimi_vl.py:377:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/lfm2_moe.py:699:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/llava.py:451:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/llava_next.py:259:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/config.py:175:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/config.py:183:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/packed_sequence.py:344:48: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:196:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:197:29: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:203:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:205:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:221:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:222:29: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:233:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:235:44: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:240:43: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:315:39: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:939:52: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1873:33: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1876:32: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1893:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1897:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1899:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1903:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/pipeline.py:1948:40: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:58:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:68:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:135:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:328:43: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:340:43: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:345:44: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:348:51: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:362:43: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:367:44: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/preprocessing.py:370:51: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:253:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:258:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:261:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:318:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:468:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:470:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:474:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/reference_video.py:490:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/validation.py:43:34: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/minimax_h3/validation.py:50:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/mistral3.py:327:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/molmo2.py:1315:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/molmo2.py:1329:31: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/moondream3.py:1133:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/moondream3.py:1168:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/moondream3.py:1189:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/moonvit.py:143:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/nano_nemotron_vl.py:470:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/olmo2.py:78:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/olmo2.py:199:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/olmo2.py:244:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/olmo2.py:286:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/olmo2.py:402:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/openpangu_vl.py:892:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/openpangu_vl.py:923:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis.py:468:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis.py:473:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis2_5.py:488:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis2_5.py:493:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis2_5.py:522:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/ovis2_5.py:527:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/paddleocr_vl.py:352:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/qwen3_dflash.py:856:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/qwen3_dflash2.py:529:28: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/tarsier.py:345:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/terratorch.py:288:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/transformers/base.py:513:22: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/utils.py:273:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/utils.py:295:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/utils.py:750:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/utils.py:762:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/voxtral.py:267:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/models/voxtral.py:420:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/parameter.py:162:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/parameter.py:186:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/model_executor/warmup/deep_gemm_warmup.py:176:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/cache.py:107:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/hasher.py:54:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/hasher.py:58:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/hasher.py:143:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/media/video.py:125:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:336:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:380:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:566:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:570:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:602:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:603:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:606:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:625:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/parse.py:628:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/processing/context.py:447:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/multimodal/processing/processor.py:1131:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/parser/abstract_parser.py:457:36: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/parser/abstract_parser.py:595:17: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/renderers/inputs/preprocess.py:51:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/sampling_params.py:38:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/sm70_profiles/acceleration.py:27:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/sm70_profiles/acceleration.py:88:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/sm70_profiles/profile.py:37:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/tool_parsers/abstract_tool_parser.py:77:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/tool_parsers/utils.py:341:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/configs/ovis.py:93:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/configs/ovis.py:156:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/configs/ovis.py:167:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/configs/radio.py:100:32: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/configs/radio.py:103:31: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/cheers.py:48:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/funasr.py:304:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/funasr.py:315:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/mimo_v2_omni.py:507:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/mimo_v2_omni.py:587:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/transformers_utils/processors/openvla.py:79:48: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/jsontree.py:41:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:18:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:31:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:44:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:64:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:80:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:93:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:110:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:125:10: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/nvtx_pytorch_hooks.py:162:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/tensor_schema.py:109:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/utils/tensor_schema.py:114:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/attention/backends/flash_v100/kv_layout.py:36:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_manager.py:896:55: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_utils.py:1122:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_utils.py:1220:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_utils.py:1249:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_utils.py:1324:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/kv_cache_utils.py:1329:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/core/single_type_kv_cache_manager.py:1730:8: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/engine/coordinator.py:308:25: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/engine/core_client.py:1251:29: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/ple_offload/worker.py:716:14: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/serial_utils.py:295:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/serial_utils.py:457:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/serial_utils.py:468:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/serial_utils.py:469:24: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/spec_decode/llm_base_proposer.py:1088:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/structured_output/utils.py:239:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu/attn_utils.py:488:23: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu/spec_decode/eagle/eagle3_utils.py:52:22: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:501:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:1875:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:5441:36: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:5484:21: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:5582:20: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:6377:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/gpu_model_runner.py:10513:26: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/utils.py:436:28: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/v1/worker/utils.py:774:12: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/video/metrics.py:97:13: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
+vllm/video/metrics.py:101:16: UP038 Use `X | Y` in `isinstance` call instead of `(X, Y)`
